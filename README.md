@@ -31,3 +31,7 @@ This project demonstrates how Excel can be used to analyze grocery sales data an
 Author
 
 Yamin
+
+## Dashboard Preview
+
+![Supermart Dashboard](SCREENSHOT OF SUPERMART DASHBOARD.png)
